@@ -1,0 +1,6 @@
+{
+  "name": "Acceleration, Equations of Motion & Motion Graphs Studio",
+  "description": "Interactive computational kinematics laboratory for uniform acceleration, equations of motion, synchronized s-t and v-t motion graphs, two-body chase intersections, and reaction-braking distance analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
